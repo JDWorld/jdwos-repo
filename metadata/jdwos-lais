@@ -1,0 +1,12 @@
+pkgname=jdwos-lais
+pkgver=6.6.6
+pkgdesc=NetBird P2P VPN Suite
+dependencies=ollama opencode
+dependenciesdeb=ollama opencode
+architecture=x86_64 / JDW
+license=Simplified BSD License
+maintainer=JDWorld
+package_size=7K
+installed_size=7K
+build_date=21-12-2026
+update_date=21-12-2026
