@@ -1,0 +1,12 @@
+pkgname=jdwos-pmpp
+pkgver=Latest
+pkgdesc=Un tributo moderno al classico Winamp 2. Web Site: https://popamp.app
+dependencies=nessuna
+dependenciesdeb=nessuna
+architecture=x86_64 / JDW
+license=Simplified BSD License
+maintainer=JDWorld
+package_size=6K
+installed_size=42M
+build_date=24-11-2026
+update_date=20-12-2026

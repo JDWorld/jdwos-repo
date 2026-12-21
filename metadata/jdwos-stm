@@ -1,0 +1,12 @@
+pkgname=jdwos-stm
+pkgver=6.6.6
+pkgdesc=JDWorld OS System Tray Menù
+dependencies=pyqt6 kitty
+dependenciesdeb=pyqt6 kitty
+architecture=x86_64 / JDW
+license=Simplified BSD License
+maintainer=JDWorld
+package_size=420K
+installed_size=420K
+build_date=27-04-2026
+update_date=20-12-2026
