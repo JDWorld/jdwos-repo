@@ -1,0 +1,12 @@
+pkgname=jdwos-wpsch
+pkgver=6.6.6
+pkgdesc=Sfondo Desktop Horror per Tema Chiaro/Scuro
+dependencies=nessuna
+dependenciesdeb=nessuna
+architecture=x86_64 / JDW
+license=Simplified BSD License
+maintainer=JDWorld
+package_size=8M
+installed_size=8M
+build_date=22-12-2026
+update_date=22-12-2026
