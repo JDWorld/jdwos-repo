@@ -1,0 +1,13 @@
+pkgname=jdwos-corelib
+pkgver=6.6.6
+pkgdesc=Funzioni e Motore Grafico TrueColor 24bit per il JÐWØ®LÐ ØS
+pkgtags=InfernoCore 666 truecolor engine 24bit kitty fastfetch anim lib config hyperlink
+dependencies=nessuna
+dependenciesdeb=nessuna
+architecture=x86_64 / JDW
+license=Simplified BSD License
+maintainer=JDWorld
+package_size=2,8M
+installed_size=2,8M
+build_date=03-08-3036
+update_date=27-12-2026

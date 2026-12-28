@@ -1,0 +1,13 @@
+pkgname=jdwos-wpch
+pkgver=6.6.6
+pkgdesc=Sfondo Desktop [KDE] Christmas Horror per Tema Chiaro/Scuro
+pkgtags=Christmas Horror dark light desktop kde plasma wallpaper
+dependencies=nessuna
+dependenciesdeb=nessuna
+architecture=x86_64 / JDW
+license=Simplified BSD License
+maintainer=JDWorld
+package_size=8,2M
+installed_size=8,2M
+build_date=22-12-2026
+update_date=27-12-2026
